@@ -7,19 +7,17 @@ Our easy-to-use and secure tools helps educators manage, measure, and enrich lea
 
 <br/>
 
-**Link to the website:** [https://oems.netlify.app/](https://oems.netlify.app/)
-<br/>
 **Link to frontend repo:** [https://github.com/VirajPatidar/oems-frontend](https://github.com/VirajPatidar/oems-frontend)
 
 
-### Tech Stack ###
+## Tech Stack ##
 * Django
 * Django REST framework
 * SQL
 * simplejwt
 
 
-### API Endpoints ###
+## API Endpoints ##
 **Authentication:**
 | Method | URL | Description |
 | :---         | :---         | :---         
