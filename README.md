@@ -1,11 +1,9 @@
 # OEMS (Online Education Management System) Backend
 
-_This project serves as backend for [OEMS (Online Education Management System) frontend](https://github.com/VirajPatidar/oems-frontend)._
+This project serves as backend for [OEMS (Online Education Management System) frontend](https://github.com/VirajPatidar/oems-frontend).
 
-_Online Education Management System is a project that serves as the all-in-one place for teaching and learning.
-Our easy-to-use and secure tools helps educators manage, measure, and enrich learning experiences._
-
-<br/>
+Online Education Management System is a project that serves as the all-in-one place for teaching and learning.
+Our easy-to-use and secure tools helps educators manage, measure, and enrich learning experiences.
 
 **Link to frontend repo:** [https://github.com/VirajPatidar/oems-frontend](https://github.com/VirajPatidar/oems-frontend)
 
